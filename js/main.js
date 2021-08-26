@@ -1,5 +1,5 @@
 function main() {
-	 const sufix = monthDiff(new Date('2020','10'),new Date())+1
+	 const sufix = monthDiff(new Date('2020','7'),new Date())+1
 
 	 const DISCOUNT_PAGE = "https://www.udemy.com/course/astrologia-desde-cero/?couponCode=CURSOASTRODESC"+sufix;
 	 const GIFT_PAGE = "https://www.udemy.com/gift/astrologia-desde-cero/?couponCode=CURSOASTRODESC"+sufix;
