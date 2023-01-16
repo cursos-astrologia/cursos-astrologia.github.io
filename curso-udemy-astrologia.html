@@ -11,8 +11,17 @@
 </head>
 <body>
   
-  <script src="js/main.js"></script>
   <script type="text/javascript">
+    function monthDiff(d1, d2) {
+    var months;
+    months = (d2.getFullYear() - d1.getFullYear()) * 12;
+    months -= d1.getMonth();
+    months += d2.getMonth();
+    return months <= 0 ? 0 : months;
+}
+
+    const BUY_PAGE = "https://www.udemy.com/join/signup-popup/?next=%2Fcart%2Fcheckout%2Fexpress%2Fcourse%2F3276288%2F%3FcouponCode=CURSOASTRODESC"+sufix;
+
     console.log(BUY_PAGE);
     window.location.href = BUY_PAGE;
   </script>
