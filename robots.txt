@@ -1,4 +1,4 @@
-Sitemap: https://cursos-astrologia.github.io/sitemap.txt
 User-agent: *
-Disallow: /css/
-Disallow: /js/
+Allow: /
+
+Sitemap: https://cursos-astrologia.github.io/sitemap.xml
